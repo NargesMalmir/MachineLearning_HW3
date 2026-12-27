@@ -1,4 +1,3 @@
-```markdown
 # Machine Learning — Assignment 3
 
 This repository contains the analytical report and Python implementations for **Machine Learning Homework 3**, focusing on **Support Vector Machines (SVMs)**, **Kernel Methods**, and **ID3 Decision Trees**.
